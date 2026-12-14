@@ -280,6 +280,10 @@ body.menu-open .mmenu>ul>li{opacity:1;transform:none}
 .panel strong{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:var(--accent)}
 .panel span{display:block;margin-top:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 
+.jaffil{font-size:16px;color:var(--muted);text-align:left;margin:0 0 26px}
+.jquote{font-family:var(--serif);font-style:italic;font-size:clamp(19px,1.7vw,22px);line-height:1.6;color:var(--ink);margin:0 0 22px}
+.jmore{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--accent);text-decoration:none;transition:gap .3s}
+.jmore:hover{gap:14px}
 /* JURY GRID + MODAL */
 .jgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;margin-top:34px}
 .jcard{display:block;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:inherit;color:inherit}
@@ -420,6 +424,7 @@ body.home .footer{display:none}
   .empty{padding:50px 22px}
   .footer .top{grid-template-columns:minmax(0,1fr)}
   .quote{padding-left:18px}
+  .jquote{text-align:left;font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
@@ -805,11 +810,12 @@ body.home .footer{display:none}
         </figure>
       </div>
       <div class="reveal dl1">
-        <h2 class="h2" style="margin-bottom:10px">Edwin E. S. Kim</h2>
-        <p class="note" style="text-align:left;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Professor of Violin, Hanyang University, Korea · Artistic Director</p>
-        <p>Edwin E. S. Kim, Professor of Violin at Hanyang University in Seoul, has built his career through a long series of victories and prizes at international competitions across Europe, performing widely on European stages. Drawing on this experience, he founded the Asia–Europe International Violin Concerto Competition to give the next generation of Asian musicians a real opportunity to reach the European stage.</p>
-        <p>As Artistic Director and President of the Jury, he evaluates not only each violinist's musical ability and artistic individuality, but also their capacity to perform with an orchestra and their potential to grow as a professional soloist.</p>
-        <span class="label" style="margin-top:34px">International Competition Awards</span>
+        <span class="label">Founding Artistic Director · President of the Jury</span>
+        <h2 class="h2" style="margin-bottom:8px">Prof. Edwin E. S. Kim</h2>
+        <p class="jaffil">Professor of Violin, Hanyang University, Korea</p>
+        <p class="jquote">“This competition was created to build a bridge, from the practice rooms where young Asian violinists grow today to the concert stages of Europe. Together with my colleagues on the jury, I look forward to hearing your playing, your musical ideas and your own voice on the instrument.”</p>
+        <a class="jmore" href="#greeting">Read the full greeting <span>→</span></a>
+        <span class="label" style="margin-top:48px">International Competition Awards</span>
         <ul class="awards">
           <li><span>Zinetti International Chamber Music Competition, Italy</span><span>First Prize</span></li>
           <li><span>Maria Canals International Music Competition, Spain</span><span>First Prize</span></li>
