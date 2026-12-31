@@ -921,9 +921,9 @@ body.home .footer{display:none}
         <ul class="clist">
           <li><span>Competition</span><span>Asia–Europe International Violin Concerto Competition</span></li>
           <li><span>Email</span><a href="mailto:asia.aeivcc@gmail.com">asia.aeivcc@gmail.com</a></li>
-          <li><span>Instagram</span><a data-social="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li>
+          <li><span>Instagram</span><a data-social="instagram" href="#" target="_blank" rel="noopener">@asia_aeivcc.official</a></li>
           <li><span>YouTube</span><a data-social="youtube" href="#" target="_blank" rel="noopener">YouTube</a></li>
-          <li><span>Facebook</span><a data-social="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li>
+          <li><span>Facebook</span><a data-social="facebook" href="#" target="_blank" rel="noopener">asia.aeivcc.official</a></li>
           <li><span>Partner</span><a href="https://www.schwingungen.at/" target="_blank" rel="noopener">IMK</a></li>
         </ul>
       </div>
@@ -989,9 +989,9 @@ body.home .footer{display:none}
    ============================================================ */
 const JOTFORM_URL = "";   // e.g. "https://form.jotform.com/xxxxxxxxxxxx"
 const SOCIAL = {
-  instagram: "",          // e.g. "https://www.instagram.com/xxxx"
-  youtube:   "",
-  facebook:  ""
+  instagram: "https://www.instagram.com/asia_aeivcc.official/",
+  youtube:   "",          // add a YouTube link here later; the icon stays hidden until then
+  facebook:  "https://www.facebook.com/asia.aeivcc.official"
 };
 /* JURY — fill in when profiles arrive.
    photo: "images/filename.jpg"  (leave "" to show the placeholder)
@@ -1017,7 +1017,7 @@ const CLOSE = new Date("2027-02-22T23:59:00+09:00");
   // Social links
   document.querySelectorAll('[data-social]').forEach(a=>{
     const u=SOCIAL[a.dataset.social];
-    if(u){a.href=u}else{a.href='#contact';a.removeAttribute('target')}
+    if(u){a.href=u}else{const li=a.closest('.clist li');(li||a).style.display='none'}
   });
 
   // Jury grid + modal
